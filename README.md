@@ -47,7 +47,7 @@
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/41def00c-e2f6-444e-a8d6-670f36f87f3d" /> **Python** - intermediate working 
 - :us: **English** - professional working
 - :cn: **Mandarin Chinese** - Simplified (Intermediate) || **简体中文** - 中级
-- :cn: **Mandarin Chinese** - Traditional (Lower-Intermediate) || **簡體中文** - 初中級
+- :cn: **Mandarin Chinese** - Traditional (Lower-Intermediate) || **繁體中文** - 初中級
 
 # :computer_mouse: Skills
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/a19b1104-8e37-4fc6-abfa-a3ec73985217" /> **Small Signal Analysis** - linearizing nonlinear devices (transistors, diodes) around a DC bias point to derive AC equivalent circuits; used for gain, input/output impedance, and frequency response in amplifier and analog IC design 
