@@ -20,6 +20,8 @@
 ### :computer: Digital Logic
 - <img width="40" height="20" alt="image" src="https://github.com/user-attachments/assets/fb813ccf-5621-4bff-b7d0-63dcdc2bdb80" /> **Logisim-Evolution** - gate-level logic and timing simulation
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/159d5444-2ca7-40f8-b890-fc140d7c0d65" /> **TKGate** - gate-level logic and timing simulation
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/ecb33f68-7993-4616-a235-6f4820b5a8a3" /> **SimulIDE** - gate-level logic and timing simulation
+
 
 ### :compass: Computation, DSP & Analysis
 - <img width="80" height="20" alt="image" src="https://github.com/user-attachments/assets/1dea749e-9b94-42c2-8c8a-49d4edecb581" /> **GNU-Radio** - DSP/SDR flowgraphs and real-time signal chains
