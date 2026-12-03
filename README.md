@@ -9,9 +9,6 @@
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/30be2924-e308-43df-b472-e9149d8833ca" /> **LibrePCB** - open PCB/schematic editor with a modern library approach
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/01671f9b-af5e-443d-adfe-3928f7d8de5d" /> **EasyEDA-Pro** - online team-collaborative PCB suite
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/4947c090-8c39-424a-89d9-f4e5b2001e56" /> **Horizon-EDA** - electronic design automation PCB workflow
-- 
-
-
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/c4277263-0b8f-43ad-9d32-c0bbe9bc0038" /> **LTspice** - analog SPICE simulation with a schematic frontend
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/bb24d52d-2dc5-4e5d-98e4-2557a48f589d" /> **Xschem** - schematic editor for VLSI/analog; netlists to SPICE/VHDL/Verilog
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/61cc619b-eb04-46c3-a91e-c532c555f86b" /> **Qucs-S** - schematic capture frontend for ngspice/Xyce
