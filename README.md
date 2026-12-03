@@ -7,6 +7,11 @@
 ### :chart_with_downwards_trend: Circuit Design & Simulation:
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/0e1eb423-bb23-4f8f-b6b0-b7159df3ec0e" /> **Kicad** - full PCB suite: schematic, layout, 3D viewer, integrated ngspice
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/30be2924-e308-43df-b472-e9149d8833ca" /> **LibrePCB** - open PCB/schematic editor with a modern library approach
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/01671f9b-af5e-443d-adfe-3928f7d8de5d" /> **EasyEDA-Pro** - online team-collaborative PCB suite
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/4947c090-8c39-424a-89d9-f4e5b2001e56" /> **Horizon-EDA** - electronic design automation PCB workflow
+- 
+
+
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/c4277263-0b8f-43ad-9d32-c0bbe9bc0038" /> **LTspice** - analog SPICE simulation with a schematic frontend
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/bb24d52d-2dc5-4e5d-98e4-2557a48f589d" /> **Xschem** - schematic editor for VLSI/analog; netlists to SPICE/VHDL/Verilog
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/61cc619b-eb04-46c3-a91e-c532c555f86b" /> **Qucs-S** - schematic capture frontend for ngspice/Xyce
@@ -43,10 +48,13 @@
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/43396992-7701-4a81-8229-d100b6928aeb" /> **TeXstudio** - LaTeX editing and publishing
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/98a724d0-5724-4186-9cb7-72ea27db32f8" /> **TeXmacs** - Scientific document editor
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/97caa9d3-30db-43d9-9499-27d945f25d10" /> **LibreCAD** - 2D technical drawing
-- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/d5193c9a-0aeb-4991-a08c-f0585c0c3ff7" /> **Avogadro** - molecular modeling and visualization
-- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/6a0d31ba-393e-4127-a503-e1744fefbc71" /> **Coot** - macromolecular model builder
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/357878f2-dc99-4e95-8de3-3a190eb3935f" /> **QElectroTech** - editor for industrial diagrams; electrical, pneumatic, hydraulic, and P&ID schematics
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/4a4fa45a-df79-4e03-af4f-9422656f0f31" /> **Xournal++** - handwriting notes & file annotation
+
+### :microbe: Biology, Chemistry & Misc:
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/d2740314-3ec0-4ae5-92ca-bef2c76994ef" /> **Coot** - macromolecular model builder
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/d5193c9a-0aeb-4991-a08c-f0585c0c3ff7" /> **Avogadro** - molecular modeling and visualization
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/627b60ef-ed40-4d74-8e41-2bdc1b466dc5" /> **NEST-Desktop** - spiking neuronal network simulation
 
 
 # :keyboard: Languages
