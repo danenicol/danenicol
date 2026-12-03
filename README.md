@@ -28,6 +28,7 @@
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/e149a855-b0cf-435f-94d9-a75cff9d2b7b" /> **DFCgen** - FIR/IIR filter coefficient generation
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/7bbe582c-e6b3-4dd3-89c8-45db703985a9" /> **Xcos** - hybrid dynamical system modeling and simulation
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/34c1bfc6-c533-420f-befb-690b512861d3" /> **Maxima** - symbolic and numeric mathematics
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/a1c7f64b-2d1b-4336-a960-50049027a825" /> **Genius** - general purpose calculator program
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/db8e1898-20fb-49e5-9b98-88b2e1835718" /> **GNU-Octave** - numerical computing and scripting
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/536436d5-04da-42f1-88e3-458e73e9156a" /> **Fityk** - curve fitting and data analysis
 
@@ -36,12 +37,17 @@
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/0d67895f-e3ab-4ff5-839b-867978f9c952" /> **Quincy-2005** - lightweight C/C++ IDE
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/a1e040cb-6c50-4f0b-982d-227100d2395b" /> **QtSpim** - MIPS assembly simulator
 - <img width="40" height="20" alt="image" src="https://github.com/user-attachments/assets/de33a83a-0054-46c3-af0a-5be39dca60cc" /> **STN32CubeIDE** - STM32 embedded development
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/5b49dec8-0320-40b8-be32-76f383bef458" /> **IMSProg** - EEPROM/Flash chip reading & writing
 
 ### :file_folder: Documentation, Drawing & Misc:
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/43396992-7701-4a81-8229-d100b6928aeb" /> **TeXstudio** - LaTeX editing and publishing
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/98a724d0-5724-4186-9cb7-72ea27db32f8" /> **TeXmacs** - Scientific document editor
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/97caa9d3-30db-43d9-9499-27d945f25d10" /> **LibreCAD** - 2D technical drawing
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/d5193c9a-0aeb-4991-a08c-f0585c0c3ff7" /> **Avogadro** - molecular modeling and visualization
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/6a0d31ba-393e-4127-a503-e1744fefbc71" /> **Coot** - macromolecular model builder
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/357878f2-dc99-4e95-8de3-3a190eb3935f" /> **QElectroTech** - editor for industrial diagrams; electrical, pneumatic, hydraulic, and P&ID schematics
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/4a4fa45a-df79-4e03-af4f-9422656f0f31" /> **Xournal++** - handwriting notes & file annotation
+
 
 # :keyboard: Languages
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/4633be39-0629-4ad2-87ad-6321d02f1527" /> **C** - professional working
