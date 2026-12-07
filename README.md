@@ -33,6 +33,7 @@
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/a1c7f64b-2d1b-4336-a960-50049027a825" /> **Genius** - general purpose calculator program
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/db8e1898-20fb-49e5-9b98-88b2e1835718" /> **GNU-Octave** - numerical computing and scripting
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/536436d5-04da-42f1-88e3-458e73e9156a" /> **Fityk** - curve fitting and data analysis
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/27e84456-0095-4830-8bad-4dba6ba1e146" /> **Elmer-Studio** - model builder designed to build, solve, and post-process multiphysics models for the Elmer FEM solver
 
 ### :floppy_disk: Embedded & Programming
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/1bcba259-13ce-44f3-bd2c-6ada11e5761b" /> **Geany** - lightweight code editor
